@@ -1,28 +1,21 @@
-<!DOCTYPE html>
-<html>
+<?php include 'header.php'; ?>
 
-<body>
+<section class="contact-section">
 
-<h2>Contact Us</h2>
+<h1>Contact Us</h1>
 
-<form method="POST" action="send.php">
+<form action="send.php" method="POST">
 
-<input type="text" name="name" placeholder="Name">
+<input type="text" name="name" placeholder="Your Name" required>
 
-<br><br>
+<input type="email" name="email" placeholder="Your Email" required>
 
-<input type="email" name="email" placeholder="Email">
+<textarea name="message" placeholder="Your Message"></textarea>
 
-<br><br>
-
-<textarea name="message" placeholder="Message"></textarea>
-
-<br><br>
-
-<button type="submit">Send</button>
+<button type="submit">Send Message</button>
 
 </form>
 
-</body>
+</section>
 
-</html>
+<?php include 'footer.php'; ?>
